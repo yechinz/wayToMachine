@@ -8,7 +8,7 @@ from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.oxml.ns import qn
 from docx.oxml import OxmlElement
 
-SRC = "机器视觉学习路线图.md"
+SRC = "path/机器视觉学习路线图.md"
 OUT = "机器视觉学习路线图.docx"
 
 BODY_FONT = "微软雅黑"
